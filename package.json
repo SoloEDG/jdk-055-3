@@ -6,7 +6,9 @@
   "scripts": {
     "dev": "vite",
     "typecheck": "tsc --noEmit",
-    "build": "vite build"
+    "build": "vite build",
+    "verify:remote": "node scripts/remote-tool.mjs verify",
+    "trace:dump": "node scripts/remote-tool.mjs dump"
   },
   "dependencies": {
     "react": "^19.2.0",

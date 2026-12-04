@@ -56,6 +56,14 @@ export function useStudio() {
       );
       setPreview(program.camera);
     },
+    cutTo: (camera: CameraId, action?: string) => {
+      if (camera === program.camera) return;
+      commit(
+        { ...program, camera, graphic: { ...graphic } },
+        action ?? cutLabel(program.camera, camera),
+      );
+      setPreview(program.camera);
+    },
     setMixer: (mixer: Mixer, label: string) => commit({ ...program, mixer }, label + "音量调整"),
     toggleGraphic: () =>
       commit(

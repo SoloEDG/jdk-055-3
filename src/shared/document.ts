@@ -1,4 +1,4 @@
-export type CameraId = "wide" | "close" | "side" | "overhead";
+export type CameraId = "wide" | "close" | "side" | "overhead" | "remote";
 export type Camera = {
   id: CameraId;
   name: string;

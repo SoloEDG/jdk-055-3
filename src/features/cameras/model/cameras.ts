@@ -4,4 +4,5 @@ export const cameras: Camera[] = [
   { id: "close", name: "主唱特写", lens: "85 mm", x: 0.5, y: 0.51, zoom: 2.25 },
   { id: "side", name: "侧台跟拍", lens: "50 mm", x: 0.33, y: 0.49, zoom: 1.65 },
   { id: "overhead", name: "舞台俯拍", lens: "35 mm", x: 0.55, y: 0.38, zoom: 1.25 },
+  { id: "remote", name: "远端机位", lens: "IP · 2.5Mbps", x: 0.5, y: 0.5, zoom: 1 },
 ];
